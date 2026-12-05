@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.netlify.aesthetic_halva_1817fe.twa",
+      "sha256_cert_fingerprints": [
+        "73:E9:35:B2:71:AD:66:31:DD:B3:D6:77:FF:CE:E5:0E:4B:F7:D1:EA:A2:CF:3F:71:E9:88:02:2B:7B:CF:AD:64"
+      ]
+    }
+  }
+]
